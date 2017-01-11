@@ -6,6 +6,10 @@ Here is a link to the basic Unity tutorials:
 
 https://unity3d.com/learn/tutorials
 
+Here is a good looking Vive guide once you are familiar with Unity:
+
+https://www.raywenderlich.com/149239/htc-vive-tutorial-unity
+
 useful first Webots Tutorial:
 
 https://www.cyberbotics.com/doc/guide/tutorial-1-your-first-simulation-in-webots-20-minutes
